@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Portfolio Console — Sandeep Kumar R</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark" id="brand-wordmark">sandeep<span class="wordmark-dot" aria-hidden="true">.</span></a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a class="nav-btn is-active" href="#top" data-view="console">Console</a>
+        <a class="nav-btn" href="#view-work" data-view="work">Work</a>
+        <a class="nav-btn" href="#view-about" data-view="about">About</a>
+        <a class="nav-btn" href="#view-process" data-view="process">Process</a>
+        <a class="nav-btn" href="#view-services" data-view="services">Services</a>
+      </nav>
+
+      <a href="#contact" class="header-cta">Let’s Talk</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero container" aria-labelledby="hero-heading">
+      <div class="intro intro--with-photo">
+        <div class="hero-photo-wrap">
+          <img src="assets/headshot.jpg" alt="Sandeep Kumar R headshot" class="hero-headshot" />
+        </div>
+        <div class="intro-text">
+          <p class="availability">
+            <span class="status-dot" aria-hidden="true"></span>
+            Available for work
+          </p>
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I’m <span id="display-name" class="highlight-name" contenteditable="true" spellcheck="false" role="textbox" aria-label="Editable display name" title="Click to edit display name">Sandeep</span>
+          </h1>
+          <p class="hero-subtitle">
+            BCA Analytics student at Kristu Jayanti University (26BCNA37) with a 94% 2nd PUC CSBA background. I build SQL-backed apps, small Node.js APIs, and clean data workflows. Next, I want to grow into analytics engineering and full-stack product builds.
+          </p>
+        </div>
+      </div>
+
+      <div class="console-wrapper">
+        <div class="console-stage" id="console-stage">
+          <img
+            src="assets/device-reference.jpg"
+            alt="Graphite mechanical switch console case with top terminal display and eleven switch wells"
+            class="device-photo"
+            width="1536"
+            height="1024"
+            draggable="false"
+          />
+
+          <div class="console-screen" id="console-screen">
+            <div class="screen-meta">
+              <span id="screen-index-label">SANDEEP / ANALYTICS INDEX</span>
+              <span id="screen-status" class="screen-status">TYPING</span>
+            </div>
+            <div class="screen-title-row">
+              <h2 id="screen-title" class="screen-title" aria-label="Sandeep's portfolio">
+                <span id="screen-typed" aria-hidden="true"></span><span id="screen-caret" class="screen-caret" aria-hidden="true"></span>
+              </h2>
+            </div>
+            <p id="screen-desc" class="screen-desc">A curious mind. A world of possibilities.</p>
+          </div>
+
+          <div class="keycaps-layer" id="keycaps-layer"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="view-work" class="page-view container" aria-labelledby="view-work-heading">
+      <div class="page-view-head">
+        <div>
+          <p class="certs-kicker">01 / SELECTED WORK</p>
+          <h2 id="view-work-heading" class="certs-heading">Selected Work</h2>
+        </div>
+        <button type="button" class="header-cta" data-view="console">← Back to Console</button>
+      </div>
+      <div class="modal-body">
+        <article class="modal-card">
+          <h3>Relational Portfolio & Telemetry Engine</h3>
+          <p>Single-page portfolio powered by Express, SQLite, and interactive mechanical console navigation.</p>
+          <div class="modal-tags"><span>Node.js</span><span>Express</span><span>SQLite</span><span>JavaScript</span></div>
+        </article>
+        <article class="modal-card">
+          <h3>Exploratory Data Analysis & KPI Dashboards</h3>
+          <p>Statistical cleaning, aggregation, and visual storytelling built with pandas, NumPy, Power BI, and Tableau.</p>
+          <div class="modal-tags"><span>Python</span><span>pandas</span><span>Power BI</span><span>Tableau</span></div>
+        </article>
+        <article class="modal-card">
+          <h3>Code Mentor — Offline Socratic SQL & Python Tutor</h3>
+          <p>Local-first coding assistant architecture combining SQLite progress tracking with local models.</p>
+          <div class="modal-tags"><span>Python</span><span>SQLite</span><span>Gradio</span><span>Ollama</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-about" class="page-view container" aria-labelledby="view-about-heading">
+      <div class="page-view-head">
+        <div>
+          <p class="certs-kicker">02 / ABOUT ME</p>
+          <h2 id="view-about-heading" class="certs-heading">About Sandeep Kumar R</h2>
+        </div>
+        <button type="button" class="header-cta" data-view="console">← Back to Console</button>
+      </div>
+      <div class="modal-body">
+        <article class="modal-card">
+          <h3>Academic Foundation</h3>
+          <p>Pursuing BCA Analytics (2026–2029, Section A, Roll No. 26BCNA37) at Kristu Jayanti University, Bengaluru. Completed 2nd PUC CSBA at Indian Academy PU College with 94%.</p>
+          <div class="modal-tags"><span>BCA Analytics</span><span>94% 2nd PUC</span><span>Bengaluru</span></div>
+        </article>
+        <article class="modal-card">
+          <h3>Core Stack & Languages</h3>
+          <p>Hands-on with C, Python, SQL, RDBMS, Node.js, and Git. Fluent in English, Kannada, Hindi, and Tamil.</p>
+          <div class="modal-tags"><span>C</span><span>Python</span><span>SQL</span><span>Node.js</span><span>Git</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-process" class="page-view container" aria-labelledby="view-process-heading">
+      <div class="page-view-head">
+        <div>
+          <p class="certs-kicker">03 / MY PROCESS</p>
+          <h2 id="view-process-heading" class="certs-heading">How I Build</h2>
+        </div>
+        <button type="button" class="header-cta" data-view="console">← Back to Console</button>
+      </div>
+      <div class="modal-body">
+        <article class="modal-card">
+          <h3>01. Model the Data First</h3>
+          <p>Normalize relational tables, verify constraints, and define API contracts before touching visual polish.</p>
+          <div class="modal-tags"><span>RDBMS</span><span>SQL</span><span>REST APIs</span></div>
+        </article>
+        <article class="modal-card">
+          <h3>02. Build Tactile, Fast Interfaces</h3>
+          <p>Semantic HTML, accessible keyboard navigation, and verified assets across desktop and mobile.</p>
+          <div class="modal-tags"><span>Semantic HTML</span><span>CSS</span><span>Accessibility</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="view-services" class="page-view container" aria-labelledby="view-services-heading">
+      <div class="page-view-head">
+        <div>
+          <p class="certs-kicker">04 / WHAT I DO</p>
+          <h2 id="view-services-heading" class="certs-heading">Capabilities</h2>
+        </div>
+        <button type="button" class="header-cta" data-view="console">← Back to Console</button>
+      </div>
+      <div class="modal-body">
+        <article class="modal-card">
+          <h3>Data Analytics & Visualization</h3>
+          <p>Cleaning datasets, writing analytical SQL queries, and building clear dashboards.</p>
+          <div class="modal-tags"><span>Python</span><span>SQL</span><span>Excel</span><span>Power BI</span></div>
+        </article>
+        <article class="modal-card">
+          <h3>Full-Stack Web Development</h3>
+          <p>Responsive front-ends paired with lightweight Node.js/Express APIs and persistent storage.</p>
+          <div class="modal-tags"><span>HTML/CSS/JS</span><span>Node.js</span><span>Express</span><span>SQLite</span></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="credibility-strip" aria-label="Highlights">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>BCA Analytics • Kristu Jayanti University</span>
+          <span class="sep" aria-hidden="true">✦</span>
+          <span>SQL • Python • Node.js • Full-Stack Apps built</span>
+          <span class="sep" aria-hidden="true">✦</span>
+          <span>94% 2nd PUC CSBA • Bengaluru</span>
+          <span class="sep" aria-hidden="true">✦</span>
+          <span>BCA Analytics • Kristu Jayanti University</span>
+          <span class="sep" aria-hidden="true">✦</span>
+          <span>SQL • Python • Node.js • Full-Stack Apps built</span>
+          <span class="sep" aria-hidden="true">✦</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span>BCA Analytics • Kristu Jayanti University</span>
+          <span class="sep">✦</span>
+          <span>SQL • Python • Node.js • Full-Stack Apps built</span>
+          <span class="sep">✦</span>
+          <span>94% 2nd PUC CSBA • Bengaluru</span>
+          <span class="sep">✦</span>
+          <span>BCA Analytics • Kristu Jayanti University</span>
+          <span class="sep">✦</span>
+          <span>SQL • Python • Node.js • Full-Stack Apps built</span>
+          <span class="sep">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="certificates" class="certs-section container" aria-labelledby="certs-heading">
+      <div class="certs-header">
+        <div>
+          <p class="certs-kicker">CREDENTIALS & PROOF</p>
+          <h2 id="certs-heading" class="certs-heading">Certificates</h2>
+        </div>
+        <p class="certs-note">Drop your certificate images into <code>assets/certs/</code> to display them here.</p>
+      </div>
+      <div class="certs-grid">
+        <article class="cert-card">
+          <div class="cert-frame">
+            <img src="assets/certs/nasscom%20digital%20engineering.jpg" alt="NASSCOM Digital Engineering certificate" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="cert-fallback">Add <code>assets/certs/nasscom digital engineering.jpg</code></div>
+          </div>
+          <h3>NASSCOM Digital Engineering</h3>
+          <p>Issuer: NASSCOM</p>
+        </article>
+        <article class="cert-card">
+          <div class="cert-frame">
+            <img src="assets/certs/front%20end%20web%20developer.jpg" alt="Front End Web Developer certificate" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="cert-fallback">Add <code>assets/certs/front end web developer.jpg</code></div>
+          </div>
+          <h3>Front End Web Developer</h3>
+          <p>Front End Web Development Certificate</p>
+        </article>
+        <article class="cert-card">
+          <div class="cert-frame">
+            <img src="assets/certs/Google%20data%20analytics.jpg" alt="Google Data Analytics certificate" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <div class="cert-fallback">Add <code>assets/certs/Google data analytics.jpg</code></div>
+          </div>
+          <h3>Google Data Analytics</h3>
+          <p>Issuer: Google</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section container" aria-labelledby="contact-heading">
+      <div class="contact-grid">
+        <div>
+          <h2 id="contact-heading" class="contact-heading">Good design<br />starts with hello.</h2>
+        </div>
+        <div class="contact-right">
+          <p class="contact-copy">Have a project in mind, a half-formed idea, or just want to say hi?</p>
+          <a href="mailto:kmrs7482@gmail.com" class="contact-link">
+            kmrs7482@gmail.com <span aria-hidden="true">↗</span>
+          </a>
+          <div class="social-row">
+            <a href="https://github.com/Sandeepgithub56" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/sandeep-kumar-r-28a9a93a0" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="section-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-heading" hidden>
+    <div class="modal-panel" tabindex="-1">
+      <div class="modal-header">
+        <span id="modal-kicker" class="modal-kicker">SECTION</span>
+        <button type="button" id="modal-close" class="modal-close" aria-label="Close dialog">×</button>
+      </div>
+      <h2 id="modal-heading" class="modal-heading"></h2>
+      <p id="modal-lead" class="modal-lead"></p>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
